@@ -23,3 +23,5 @@ itereeritava objekti (näiteks loendi) elemendid.
 * Näide:
 `my_list = [1, 2, 3, 4]`
 `print(sum(my_list))  # Prindib 10`
+
+[Home](https://github.com/Laikbob/Test1/wiki)
