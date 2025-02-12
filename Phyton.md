@@ -1,3 +1,4 @@
+Phyton see on ilus programm kui alusta töötada IT
 1. print()
 Kirjeldus: Funktsioon andmete väljastamiseks konsooli.
 * Näide:
