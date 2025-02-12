@@ -5,3 +5,4 @@
 - [Deploy](https://github.com/Laikbob/Test1/wiki/_new)
 - [Statistika](https://github.com/Laikbob/Test1/wiki/_new)
 - [Turvalisus](https://github.com/Laikbob/Test1/wiki/_new)
+- [Ülesanne](https://github.com/Laikbob/Test1/wiki/Dokumentatsiooni-loomine)
